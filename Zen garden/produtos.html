@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <!--SE) (Search Engine Optimization)-->
     <meta charset="UTF-8">
@@ -7,26 +8,20 @@
     <meta name="keywords" content="HTML, CSS, Senac Botucatu, Curso Técnico em Informática, TI39">
     <meta name="author" content="Davi">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" media="screen" href="style.css">
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="https://www.csszengarden.com/zengarden.xml">
+    <meta name="robots" content="all">
     <title>Amigo Bicho</title>
 </head>
-<body>
-    <main>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="cuidados.html">Cuidados</a></li>
-                <li><a href="curiosidade.html">Curiosidade</a></li>
-                <li><a href="produtos.html">produtos</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
-        <header>
-            <h1>Produtos</h1>
-        </header>
-        <hr>
-        <section>
-            <article>
+
+<body id="css-zen-garden">
+    <div class="page-wrapper">
+        <section class="intro" id="zen-intro">
+            <header role="banner">
+                <h1>Produtos</h1>
+            </header>
+            <hr>
+            <div class="preamble" id="zen-preamble" role="article">
                 <h2>Produtos para seu Amigo Bicho</h2>
                 <div class="produto">
                     <h2>Ração Premium para Cães</h2>
@@ -51,12 +46,54 @@
                     <p>Gaiola espaçosa e segura para pássaros de pequeno porte</p>
                     <div class="preco">R$ 149,90</div>
                 </div>
-            </article>
+            </div>
         </section>
+
         <hr>
         <footer>
             <h6>Desenvolvido por &reg; &copy; Bicho Amigo &#x1F436;</h6>
         </footer>
-    </main>
+    </div>
+
+
+    <aside class="sidebar" role="complementary">
+        <div class="wrapper">
+            <div class="design-selection" id="design-selection">
+                <h3 class="select">Lista para acessar:</h3>
+                <nav role="navigation">
+                    <ul>
+                        <li>
+                            <a href="index.html" class="design-name">Home</a>
+                        </li>
+                        <li>
+                            <a href="cuidados.html" class="design-name">Cuidados</a>
+                        </li>
+                        <li>
+                            <a href="curiosidade.html" class="design-name">Curiosidade</a>
+                        </li>
+                        <li>
+                            <a href="produtos.html" class="design-name">Produtos</a>
+                        </li>
+                        <li>
+                            <a href="contato.html" class="design-name">Contato</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+
+
+        </div>
+    </aside>
+
+
+    <div class="extra1" role="presentation"></div>
+    <div class="extra2" role="presentation"></div>
+    <div class="extra3" role="presentation"></div>
+    <div class="extra4" role="presentation"></div>
+    <div class="extra5" role="presentation"></div>
+    <div class="extra6" role="presentation"></div>
+
 </body>
+
 </html>

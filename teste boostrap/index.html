@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <title>Boostrap</title>
+</head>
+
+<body style="padding: 20px;">
+
+    <nav class="navbar md:navbar-expand bg-1">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Link</a>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                                Menu
+                            </button>
+                            <div class="menu">
+                                <a class="menu-item" href="#">Action</a>
+                                <a class="menu-item" href="#">Another action</a>
+                                <hr class="menu-divider">
+                                <a class="menu-item" href="#">Something else here</a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                        </li>
+                    </ul>
+                    <form class="hstack gap-2" role="search">
+                        <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn-solid btn-icon theme-secondary" type="submit">
+                            <svg class="bi" width="16" height="16">
+                                <use href="#search" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+    <hr>
+    <hr>
+    <div class="form-floating">
+        <label for="floatingInput">Email address</label>
+        <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+    </div>
+    <div class="form-floating">
+        <label for="floatingPassword">Password</label>
+        <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+    </div>
+
+    <hr><hr>
+
+    <div class="otp" data-bs-otp>
+  <input type="text" class="otp-input" maxlength="6" inputmode="numeric" autocomplete="one-time-code" aria-label="Verification code">
+</div>
+
+<hr><hr>
+
+<form class="grid grid-cols-1 gap-5" data-bs-validate novalidate>
+  <div class="grid gap-5">
+    <div class="form-field md:g-col-6">
+      <label for="validationCustom01" class="form-label">Name</label>
+      <input type="text" class="form-control" id="validationCustom01" value="Mark Otto" required aria-describedby="validationCustom01Feedback">
+      <div id="validationCustom01Feedback" class="invalid-feedback">Full name is required</div>
+    </div>
+    <div class="form-field md:g-col-6">
+      <label for="validationCustomUsername" class="form-label">Donation amount</label>
+      <div class="input-group">
+        <span class="input-group-text" id="inputGroupPrepend">$</span>
+        <input type="number" class="form-control" value="100" id="validationCustomUsername" aria-describedby="inputGroupPrepend validationCustomUsernameFeedback" required>
+      </div>
+      <div id="validationCustomUsernameFeedback" class="invalid-feedback">Please enter a donation amount</div>
+    </div>
+  </div>
+
+  <div class="form-field">
+    <label for="validationCustomAddress" class="form-label">Address</label>
+    <input type="text" class="form-control" id="validationCustomAddress" value="1234 Main St" required aria-describedby="validationCustomAddressFeedback">
+    <div id="validationCustomAddressFeedback" class="invalid-feedback">Please enter a mailing address</div>
+  </div>
+
+  <div class="grid gap-5">
+    <div class="form-field md:g-col-6">
+      <label for="validationCustom03" class="form-label">City</label>
+      <input type="text" class="form-control" id="validationCustom03" required aria-describedby="validationCustom03Feedback">
+      <div id="validationCustom03Feedback" class="invalid-feedback">Please provide a city</div>
+    </div>
+    <div class="form-field md:g-col-4">
+      <label for="validationCustom04" class="form-label">State</label>
+      <select class="form-control" id="validationCustom04" required aria-describedby="validationCustom04Feedback">
+        <option selected disabled value="">Choose…</option>
+        <option>...</option>
+      </select>
+      <div id="validationCustom04Feedback" class="invalid-feedback">Please select a state</div>
+    </div>
+    <div class="form-field md:g-col-2">
+      <label for="validationCustom05" class="form-label">Zip</label>
+      <input type="text" class="form-control" id="validationCustom05" required aria-describedby="validationCustom05Feedback">
+      <div id="validationCustom05Feedback" class="invalid-feedback">Required</div>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label class="form-label">Shipping method</label>
+    <div class="form-field mb-1">
+      <input type="radio" id="validationCustomRadio1" class="radio" name="shipping" required>
+      <div class="form-field-content">
+        <label for="validationCustomRadio1">Standard</label>
+        <small class="form-text">Arrives in 5-7 business days.</small>
+      </div>
+    </div>
+    <div class="form-field">
+      <input type="radio" id="validationCustomRadio2" class="radio" name="shipping" required>
+      <div class="form-field-content">
+        <label for="validationCustomRadio2">Express</label>
+        <small class="form-text">Arrives in 2-3 business days.</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="form-field">
+    <div class="switch">
+      <input type="checkbox" id="validationCustomSwitch" role="switch" switch>
+    </div>
+    <label for="validationCustomSwitch">Subscribe to newsletter</label>
+  </div>
+
+  <button class="btn-solid theme-primary justify-self-start" type="submit">Submit form</button>
+</form>
+
+</body>
+
+</html>

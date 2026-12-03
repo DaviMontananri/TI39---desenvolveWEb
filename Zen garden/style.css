@@ -1,4 +1,4 @@
-/* css Zen Garden default style v1.02 */
+ /* css Zen Garden default style v1.02 */
 /* css released under Creative Commons License - https://creativecommons.org/licenses/by-nc-sa/1.0/  */
 
 /* This file based on 'Tranquille' by Dave Shea */
@@ -126,7 +126,7 @@ footer a:link, footer a:visited {
 	right: 0;
 	}
 .sidebar .wrapper { 
-	font: 10px verdana, sans-serif; 
+	font: 15px verdana, sans-serif; 
 	background: transparent url(https://csszengarden.com/001/paper-bg.jpg) top left repeat-y; 
 	padding: 10px; 
 	margin-top: 150px; 
@@ -192,3 +192,87 @@ footer a:link, footer a:visited {
 	width: 148px; 
 	height: 110px;
 	}
+
+.lista strong{
+	font-weight: bold;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	color: #000;
+}
+
+.lista li {
+	font-size: 15px;
+	padding: 10px;
+}
+
+
+.texto {
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #000;
+	font-size: 15px;
+	text-align: center;
+}
+
+footer {
+	padding: 20px;
+    text-align: center;
+	font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+	font-weight: bold;
+	color: #000;
+	font-size: 20px;
+}
+
+.preamble h2 {
+	font-size: 20px;
+	padding: 10px;
+	text-align: center;
+}
+
+.lista {
+    padding: 0 0 0 40px;
+}
+
+/*####### PRODUTO #######*/
+.produto{
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.produto h2 {
+    color: #000;
+	text-align: left;
+}
+
+.produto p {
+    margin: 5px 0;
+}
+
+.preco {
+    color: coral;
+    font-weight: bold;
+}
+
+/*###### CONTATO #######*/
+
+label {
+    color: #000;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #CCC;
+}
+input[type="submit"] {
+    background-color: coral;
+    color: #FFF;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+
