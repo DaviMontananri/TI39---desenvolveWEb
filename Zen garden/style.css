@@ -196,7 +196,8 @@ footer a:link, footer a:visited {
 .lista strong{
 	font-weight: bold;
 	font-family: Verdana, Geneva, Tahoma, sans-serif;
-	color: #000;
+	color: #59775b;
+	
 }
 
 .lista li {
@@ -208,7 +209,6 @@ footer a:link, footer a:visited {
 .texto {
 	font-weight: bold;
 	font-family: Arial, Helvetica, sans-serif;
-	color: #000;
 	font-size: 15px;
 	text-align: center;
 }
@@ -241,17 +241,22 @@ footer {
 }
 
 .produto h2 {
-    color: #000;
+    color: #59775b;
 	text-align: left;
 }
 
 .produto p {
     margin: 5px 0;
+	font-size: 15px;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
 }
 
 .preco {
-    color: coral;
+    color: #849986;
     font-weight: bold;
+	font-size: 15px;
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 /*###### CONTATO #######*/
@@ -268,7 +273,7 @@ input[type="text"], input[type="email"], textarea {
     border: 1px solid #CCC;
 }
 input[type="submit"] {
-    background-color: coral;
+    background-color: #8D9C8E;
     color: #FFF;
     border: none;
     padding: 8px 16px;

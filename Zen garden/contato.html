@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <!--SE) (Search Engine Optimization)-->
     <meta charset="UTF-8">
@@ -8,73 +9,94 @@
     <meta name="author" content="Davi">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" media="screen" href="style.css">
-	<link rel="alternate" type="application/rss+xml" title="RSS" href="https://www.csszengarden.com/zengarden.xml">
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="https://www.csszengarden.com/zengarden.xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
     <meta name="robots" content="all">
     <title>Amigo Bicho</title>
 </head>
+
 <body id="css-zen-garden">
-    
-        <div class="page-wrapper">
+
+    <div class="page-wrapper">
         <section class="intro" id="zen-intro">
-        <header role="banner">
-            <h1>Contato</h1>
-        </header>
-        <hr>
-        
+            <header role="banner">
+                <h1>Contato</h1>
+            </header>
+            <hr>
+
             <div class="preamble" id="zen-preamble" role="article">
-                <h2>Entre em contato conosco</h2> 
+                <h2>Entre em contato conosco</h2>
                 <form action="#" method="post">
-                    <label>Nome:</label><br>
-                    <input type="text" value="Digite seu Nome" name="nome"><br>
-                    <label>E-mail:</label><br>
-                    <input type="email" value="Digite seu e-mail" name="email"><br>
-                    <label>Mensagem</label><br>
-                    <textarea rows="4" cols="50" name="mensagem">Digite sua mensagem</textarea><br>
+                    <!--Nome-->
+                    <div class="form-field mb-3">
+                        <label for="fieldServerName" class="form-label">Nome:</label>
+                        <input type="text" class="form-control is-valid" id="fieldServerName" required name="nome"
+                            placeholder="Digite seu nome">
+                    </div>
+                    <!--Email-->
+                    <div class="form-field">
+                        <label for="fieldText" class="form-label">E-mail:</label>
+                        <input type="email" class="form-control" id="fieldText" placeholder="Digite seu e-mail"
+                            name="email">
+                    </div>
+                    <!--Mensagem-->
+
+                    <div class="form-field">
+                        <label for="fieldTextarea" class="form-label">Mensagem</label>
+                        <textarea class="form-control" id="fieldTextarea" rows="3"
+                            placeholder="Diigte sua mensagem"></textarea>
+                    </div>
+
                     <input type="submit" value="Enviar mensagem">
                 </form>
-                
+
             </div>
         </section>
         <hr>
         <footer>
             <h6>Desenvolvido por &reg; &copy; Bicho Amigo &#x1F436;</h6>
         </footer>
-        </div>
-    
+    </div>
+
 
     <aside class="sidebar" role="complementary">
-		<div class="wrapper">
-			<div class="design-selection" id="design-selection">
-				<h3 class="select">Lista para acessar:</h3>
-				<nav role="navigation">
-					<ul>
-					<li>
-						<a href="index.html" class="design-name">Home</a>
-					</li>
-					<li>
-						<a href="cuidados.html" class="design-name">Cuidados</a> 
-					</li>
-					<li>
-						<a href="curiosidade.html" class="design-name">Curiosidade</a> 
-					</li>
-					<li>
-						<a href="produtos.html" class="design-name">Produtos</a> 
-					</li>
-					<li>
-						<a href="contato.html" class="design-name">Contato</a> 
-					</li>
-				</ul>
-				</nav>
-			</div>
-		</div>	
-	</aside>
+        <div class="wrapper">
+            <div class="design-selection" id="design-selection">
+                <h3 class="select">Lista para acessar:</h3>
+                <nav role="navigation">
+                    <ul>
+                        <li>
+                            <a href="index.html" class="design-name">Home</a>
+                        </li>
+                        <li>
+                            <a href="cuidados.html" class="design-name">Cuidados</a>
+                        </li>
+                        <li>
+                            <a href="curiosidade.html" class="design-name">Curiosidade</a>
+                        </li>
+                        <li>
+                            <a href="produtos.html" class="design-name">Produtos</a>
+                        </li>
+                        <li>
+                            <a href="contato.html" class="design-name">Contato</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </aside>
 
     <div class="extra1" role="presentation"></div>
-	<div class="extra2" role="presentation"></div>
-	<div class="extra3" role="presentation"></div>
-	<div class="extra4" role="presentation"></div>
-	<div class="extra5" role="presentation"></div>
-	<div class="extra6" role="presentation"></div>
+    <div class="extra2" role="presentation"></div>
+    <div class="extra3" role="presentation"></div>
+    <div class="extra4" role="presentation"></div>
+    <div class="extra5" role="presentation"></div>
+    <div class="extra6" role="presentation"></div>
 
 </body>
+
 </html>
